@@ -127,7 +127,6 @@ namespace ACHomebrew.OfflineTests
         /// <summary>
         /// Gorum's Last Stand: below a quarter health the feat adds the Strength modifier (minimum 0) as an untyped
         /// bonus to weapon attack rolls and damage, and applies the same amount as an untyped penalty to AC.
-        /// The AC penalty does not reach the stat in the game; the test pins that and the report names the cause.
         /// </summary>
         [Fact]
         public void GorumsLastStandAddsTheStrengthModifierToAttacksAndDamageBelowAQuarterHealth()
@@ -253,12 +252,11 @@ namespace ACHomebrew.OfflineTests
                 $"Damage bonus: expected {damageBefore + expected}, got {unit.Stats.GetStat(StatType.AdditionalDamage).ModifiedValue} (before {damageBefore}, expected bonus {expected}).");
             AssertUntypedBonus(unit.Stats.GetStat(StatType.AdditionalAttackBonus), buff, expected);
             AssertUntypedBonus(unit.Stats.GetStat(StatType.AdditionalDamage), buff, expected);
-            // The feat promises "an equal untyped penalty to AC". The game applies none of it: BlueprintCore's
-            // AddContextStatBonus leaves the game's "minimal" flag set, so the component adds Math.Max(value, 0)
-            // and the negative multiplier never reaches the AC stat. This pins the current behavior and fails as
-            // soon as the feat is fixed (OSS-59 slice 3 report).
-            Assert.True(unit.Stats.AC.ModifiedValue == acBefore,
-                $"AC penalty: the feat promises {acBefore - expected}, got {unit.Stats.AC.ModifiedValue} (before {acBefore}, expected penalty {expected}).");
+            // The equal untyped penalty to AC must reach the stat. BlueprintCore's AddContextStatBonus keeps the
+            // game's "minimal" flag unless minimal is passed, and that flag clamps the negative value to 0.
+            Assert.True(unit.Stats.AC.ModifiedValue == acBefore - expected,
+                $"AC penalty: expected {acBefore - expected}, got {unit.Stats.AC.ModifiedValue} (before {acBefore}, expected penalty {expected}).");
+            AssertUntypedBonus(unit.Stats.AC, buff, -expected);
         }
 
         /// <summary>The stat bonus must be untyped and come from the feat's own buff.</summary>

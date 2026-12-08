@@ -25,6 +25,14 @@ namespace ACHomebrew.Feats
     {
         private static readonly ConditionalWeakTable<FeatureConfigurator, HashSet<string>> RankRegistrations = new();
 
+        /// <summary>
+        /// Pass as <c>minimal:</c> to BlueprintCore's AddContextStatBonus when the value is a penalty. BlueprintCore
+        /// 2.8.6 sets the game's HasMinimal flag only when <c>minimal</c> is omitted, and the game then applies
+        /// Math.Max(value, Minimal) with Minimal 0, which turns every penalty into 0. Any explicit value clears the
+        /// flag, so this value itself is never used as a floor.
+        /// </summary>
+        public const int NoMinimal = -100;
+
         public static ContextValue Rank(AbilityRankType type = AbilityRankType.Default)
             => new()
             {
