@@ -9,6 +9,9 @@
 - 其他模组可通过 `DuelRules.RegisterChallenge` 将其挑战效果登记为决斗。规则见 [决斗与一指索命](https://github.com/Acture/ac-homebrew/blob/master/docs/duel-feats.md)（英文）。
 - 新增文字均提供八种语言。
 
+### 调整与修复
+- 体质架势的英文名由 Mountain's Deep Roots 改为 Immovable Mountain，德、西、法、意、葡、俄文名称同步调整。中文名「不动磐峰势」与规则不变，已有角色保留该架势。
+
 ## 0.2.1 — 2026-10-18
 
 ### 新增
