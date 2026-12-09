@@ -72,7 +72,7 @@ namespace ACHomebrew.Feats
                     buffGuid: Guids.Stance.Buff.Con,
                     activatableGuid: Guids.Stance.Activatable.Con,
                     keyPrefix: "Stance_Con",
-                    displayName: LocalizedText.Text("Stance_Con.Name", "Mountain's Deep Roots"),
+                    displayName: LocalizedText.Text("Stance_Con.Name", "Immovable Mountain"),
                     description: BuildDescription(
                         LocalizedText.Text("Text.StanceFeats.ConfigureAll.Text.5", "Constitution"),
                         LocalizedText.Text("Stance_Con.LoreTitle", "Anchor of the Earth."),

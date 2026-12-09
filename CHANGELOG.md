@@ -11,6 +11,7 @@
 
 ### Changed
 - Unity Mod Manager lists the author as Acture, as the repository and the package metadata do.
+- Renamed the Constitution stance **Mountain's Deep Roots** to **Immovable Mountain**, with matching names in German, Spanish, French, Italian, Portuguese and Russian. Only the name changes: its rules and the Chinese name are the same, and existing characters keep the stance.
 
 ## 0.2.1 — 2026-10-18
 
