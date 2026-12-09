@@ -48,7 +48,7 @@ The 92 existing feats below have individual icons. The six Weapon Damage feats a
 | Arcane | `SorcerousPresence` | Sovereign Decrees | 天宪法旨 |
 | Stance | `BrutalStance` | Berserker's Overrun | 破阵裂山势 |
 | Stance | `LiquidForm` | Willow in the Gale | 惊鸿穿林势 |
-| Stance | `EndlessVigor` | Mountain's Deep Roots | 不动磐峰势 |
+| Stance | `EndlessVigor` | Immovable Mountain | 不动磐峰势 |
 | Stance | `TacticalMind` | Grandmaster's Gambit | 弈者静待势 |
 | Stance | `CenteredMind` | Mirror of Still Waters | 明镜止水势 |
 | Stance | `CommandingPresence` | Vanguard's Banner | 金戈铁旌势 |

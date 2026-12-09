@@ -86,7 +86,7 @@ Maneuver adds the modifier to CMB. Arcane adds it to caster level and spell pene
 |---|---|---|
 | Berserker's Overrun | 破阵裂山势 | Strength |
 | Willow in the Gale | 惊鸿穿林势 | Dexterity |
-| Mountain's Deep Roots | 不动磐峰势 | Constitution |
+| Immovable Mountain | 不动磐峰势 | Constitution |
 | Grandmaster's Gambit | 弈者静待势 | Intelligence |
 | Mirror of Still Waters | 明镜止水势 | Wisdom (AC and Will; attack and damage penalty) |
 | Vanguard's Banner | 金戈铁旌势 | Charisma |
