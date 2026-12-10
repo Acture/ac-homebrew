@@ -11,6 +11,7 @@
 
 ### Changed
 - Unity Mod Manager lists the author as Acture, as the repository and the package metadata do.
+- **Fixed the stance and Gorum's Last Stand penalties**, which never applied: each now equals the ability modifier (minimum 0), as the descriptions already say. Gorum's Last Stand and Berserker's Overrun: AC −Strength modifier. Vanguard's Banner: AC −Charisma modifier. Willow in the Gale: attack rolls −Dexterity modifier. Mirror of Still Waters: attack rolls and damage −Wisdom modifier. Immovable Mountain (formerly Mountain's Deep Roots): attack rolls and attacks of opportunity per round −Constitution modifier, so without Combat Reflexes any Constitution of 12 or higher leaves no attacks of opportunity. A negative modifier still gives no penalty and never a bonus. No respec is required.
 - Renamed the Constitution stance **Mountain's Deep Roots** to **Immovable Mountain**, with matching names in German, Spanish, French, Italian, Portuguese and Russian. Only the name changes: its rules and the Chinese name are the same, and existing characters keep the stance.
 
 ## 0.2.1 — 2026-10-18

@@ -173,7 +173,7 @@ namespace ACHomebrew.Feats
                     baseStat: StatType.Strength)
                 .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: ModifierDescriptor.None)
                 .AddContextStatBonus(StatType.AdditionalDamage, Common.Rank(), descriptor: ModifierDescriptor.None)
-                .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: ModifierDescriptor.None, multiplier: -1)
+                .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: ModifierDescriptor.None, minimal: Common.NoMinimal, multiplier: -1)
                 .Configure();
         }
 

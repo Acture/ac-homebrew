@@ -100,7 +100,7 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AC,Common.Rank(),descriptor:ModifierDescriptor.None,multiplier:-1"
+          "StatType.AC,Common.Rank(),descriptor:ModifierDescriptor.None,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextStatBonus",
@@ -454,7 +454,7 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AC,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AC,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextStatBonus",
@@ -466,7 +466,7 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddTemporaryHitPointsFromAbilityValue",
@@ -474,11 +474,11 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextStatBonus",
-          "StatType.AttackOfOpportunityCount,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AttackOfOpportunityCount,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddAttackOfOpportunityAttackBonus",
@@ -502,11 +502,11 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AdditionalAttackBonus,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextStatBonus",
-          "StatType.AdditionalDamage,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AdditionalDamage,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextStatBonus",
@@ -542,7 +542,7 @@
         ],
         [
           "AddContextStatBonus",
-          "StatType.AC,Common.Rank(),descriptor:Desc,multiplier:-1"
+          "StatType.AC,Common.Rank(),descriptor:Desc,minimal:Common.NoMinimal,multiplier:-1"
         ],
         [
           "AddContextRankConfig",

@@ -47,7 +47,7 @@ namespace ACHomebrew.Feats
                     configureBuff: buff => buff
                         .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc)
                         .AddContextStatBonus(StatType.AdditionalDamage, Common.Rank(), descriptor: Desc)
-                        .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc, multiplier: -1)),
+                        .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1)),
                 CreateStance(
                     baseStat: StatType.Dexterity,
                     internalName: "LiquidForm",
@@ -64,7 +64,7 @@ namespace ACHomebrew.Feats
                     configureBuff: buff => buff
                         .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc)
                         .AddContextStatBonus(StatType.SaveReflex, Common.Rank(), descriptor: Desc)
-                        .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, multiplier: -1)),
+                        .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1)),
                 CreateStance(
                     baseStat: StatType.Constitution,
                     internalName: "EndlessVigor",
@@ -82,8 +82,8 @@ namespace ACHomebrew.Feats
                     {
                         return buff
                             .AddTemporaryHitPointsFromAbilityValue(descriptor: Desc, removeWhenHitPointsEnd: false, value: Common.Rank())
-                            .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, multiplier: -1)
-                            .AddContextStatBonus(StatType.AttackOfOpportunityCount, Common.Rank(), descriptor: Desc, multiplier: -1);
+                            .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1)
+                            .AddContextStatBonus(StatType.AttackOfOpportunityCount, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1);
                     }),
                 CreateStance(
                     baseStat: StatType.Intelligence,
@@ -119,8 +119,8 @@ namespace ACHomebrew.Feats
                     configureBuff: buff => buff
                         .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc)
                         .AddContextStatBonus(StatType.SaveWill, Common.Rank(), descriptor: Desc)
-                        .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, multiplier: -1)
-                        .AddContextStatBonus(StatType.AdditionalDamage, Common.Rank(), descriptor: Desc, multiplier: -1)),
+                        .AddContextStatBonus(StatType.AdditionalAttackBonus, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1)
+                        .AddContextStatBonus(StatType.AdditionalDamage, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1)),
                 CreateStance(
                     baseStat: StatType.Charisma,
                     internalName: "CommandingPresence",
@@ -162,7 +162,7 @@ namespace ACHomebrew.Feats
 
                         return buff
                             .AddAreaEffect(areaEffect)
-                            .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc, multiplier: -1);
+                            .AddContextStatBonus(StatType.AC, Common.Rank(), descriptor: Desc, minimal: Common.NoMinimal, multiplier: -1);
                     }),
             };
 
