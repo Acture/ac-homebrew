@@ -9,6 +9,8 @@
 - Other mods can register their challenge effects as duels with `DuelRules.RegisterChallenge`. See [Duel and Finger of the Reaper](docs/duel-feats.md).
 - All new text in the eight supported languages.
 
+- **7 learnable spells (OSS-439):** Meat Hook (3rd Conjuration), Vacuum (4th Conjuration), Wall of Duplicates (6th Illusion), Black Hole (7th Conjuration), Chain Frost (6th Evocation), Sonic Wave (5th Evocation), Global Silence (7th Enchantment). Each spell has class spell-list entries, proper school/level/descriptors, saving throws, and scroll items. Effect components implement real game rules for damage, pull/push, chain bounce, and global silence. Offline tests verify blueprint registration, school, level, spell-list entries, scroll existence, and effect component presence.
+
 ### Changed
 - Unity Mod Manager lists the author as Acture, as the repository and the package metadata do.
 - **Fixed the stance and Gorum's Last Stand penalties**, which never applied: each now equals the ability modifier (minimum 0), as the descriptions already say. Gorum's Last Stand and Berserker's Overrun: AC −Strength modifier. Vanguard's Banner: AC −Charisma modifier. Willow in the Gale: attack rolls −Dexterity modifier. Mirror of Still Waters: attack rolls and damage −Wisdom modifier. Immovable Mountain (formerly Mountain's Deep Roots): attack rolls and attacks of opportunity per round −Constitution modifier, so without Combat Reflexes any Constitution of 12 or higher leaves no attacks of opportunity. A negative modifier still gives no penalty and never a bonus. No respec is required.
